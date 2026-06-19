@@ -1,0 +1,27 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="500" d:DesignHeight="350"
+        x:Class="digitalclock.MainWindow"
+        Title="Digital Clock"
+        Width="500"
+        Height="350"
+        Background="Black">
+
+        <!--Panel for Time and Background Changing-->
+    
+        <Grid Width="390" Height="250" VerticalAlignment="Center" HorizontalAlignment="Center" x:Name="weatherColor">
+            <Rectangle RadiusX="15" RadiusY="15">
+                <Rectangle.Fill>
+                    <LinearGradientBrush StartPoint="50%, 0%"
+                    EndPoint="50%, 100%">
+                        <GradientStop Color="#2c67f2" Offset="0.0"></GradientStop>
+                        <GradientStop Color="#62cff4" Offset="1.0"></GradientStop>
+                    </LinearGradientBrush>    
+                </Rectangle.Fill>    
+            </Rectangle>
+            <TextBlock x:Name="dateText" Text="00:00" Foreground="white" HorizontalAlignment="Center" 
+            VerticalAlignment="Center" FontSize="75" FontFamily="Monospaced"></TextBlock>    
+        </Grid>
+</Window>
